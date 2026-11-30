@@ -31,5 +31,7 @@ Topic: **Fashion**
   * [image text](image URL)
 
 ## Part B: possible future technology
-* Idea
-  * Detail
+* A technology that goes into peoples brains and creates ideas that imagine.
+  * It can go into people's dreams and use it as inspiration to make a design.
+  * People can freely imagine anything and it will come to life.
+  * 
