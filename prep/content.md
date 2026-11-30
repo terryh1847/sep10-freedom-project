@@ -33,5 +33,7 @@ Topic: **Fashion**
 ## Part B: possible future technology
 * A technology that goes into peoples brains and creates ideas that imagine.
   * It can go into people's dreams and use it as inspiration to make a design.
-  * People can freely imagine anything and it will come to life.
-  * People who don't have artistic thinking can create their dream clothes/ fashion.
+  *People can freely imagine anything and it will come to life.
+  *People who don't have artistic thinking can create their dream clothes/ fashion.
+  *It takes less than 30 mins to create the clothes/ fashion.
+  *People with a brain can create clothes.
