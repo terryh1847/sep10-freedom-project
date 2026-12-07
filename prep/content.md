@@ -2,8 +2,7 @@
 Topic: **Fashion**
 
 ## Overview/Introduction/Context
-* Text
-* Text
+* These are the
 
 ## Part A: existing technology
 
